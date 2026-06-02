@@ -25,7 +25,7 @@ export async function createVisibleContext(): Promise<BrowserContext> {
 }
 
 /** 启动浏览器并创建上下文（无头模式，用于搜索） */
-export async function createHeadlessContext(storageState: Record<string, unknown>): Promise<BrowserContext> {
+export async function createHeadlessContext(storageState: unknown): Promise<BrowserContext> {
   const browser = await chromium.launch({
     headless: true,
   });
@@ -34,7 +34,7 @@ export async function createHeadlessContext(storageState: Record<string, unknown
     viewport: { width: 1280, height: 800 },
     userAgent:
       "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-    storageState,
+    storageState: storageState as any,
   });
   return contextInstance;
 }

@@ -30,7 +30,7 @@ server.registerTool(
     const status = await checkLoginStatus();
     return {
       content: [{ type: "text", text: JSON.stringify(status, null, 2) }],
-      structuredContent: status,
+      structuredContent: status as unknown as Record<string, unknown>,
     };
   }
 );
@@ -73,12 +73,12 @@ After login succeeds, you can use boss_search_jd to search for job descriptions.
         await saveLoginState(context);
         return {
           content: [{ type: "text", text: "Login successful! Session saved. You can now use boss_search_jd." }],
-          structuredContent: { success: true, message: "Login successful." },
+          structuredContent: { success: true, message: "Login successful." } as Record<string, unknown>,
         };
       } else {
         return {
           content: [{ type: "text", text: "Login failed or timed out. Please try boss_login again." }],
-          structuredContent: { success: false, message: "Login timed out." },
+          structuredContent: { success: false, message: "Login timed out." } as Record<string, unknown>,
         };
       }
     } catch (error) {
@@ -157,7 +157,7 @@ Returns:
 
       return {
         content: [{ type: "text", text: textContent }],
-        structuredContent: result,
+        structuredContent: result as unknown as Record<string, unknown>,
       };
     } catch (error) {
       await closeBrowser();
@@ -222,7 +222,7 @@ server.registerTool(
     await closeBrowser();
     return {
       content: [{ type: "text", text: "Browser closed. Resources cleaned up." }],
-      structuredContent: { success: true },
+      structuredContent: { success: true } as Record<string, unknown>,
     };
   }
 );

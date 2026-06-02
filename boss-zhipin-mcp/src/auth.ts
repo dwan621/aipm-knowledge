@@ -60,7 +60,7 @@ export async function saveLoginState(context: BrowserContext): Promise<void> {
 }
 
 /** 加载本地 storageState */
-export async function loadLoginState(): Promise<Record<string, unknown> | null> {
+export async function loadLoginState(): Promise<unknown> {
   const filePath = getAuthFilePath();
   try {
     const raw = await fs.readFile(filePath, "utf-8");
