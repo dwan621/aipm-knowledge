@@ -1,0 +1,14 @@
+# Obsidian configuration (user-specific, not portable)
+.obsidian/
+
+# Claude AI assistant sessions and config
+.claude/
+.claudian/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Node modules (MCP server development)
+node_modules/
