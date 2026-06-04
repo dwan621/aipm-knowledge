@@ -1,3 +1,10 @@
+---
+title: "AI写作助手 - 提示模板"
+date: 2026-06-04
+tags: [type/笔记, status/已完成, 项目/AI写作助手]
+project: ai-writing-assistant
+---
+
 # 04 - Prompt 模板库
 
 ## 设计原则

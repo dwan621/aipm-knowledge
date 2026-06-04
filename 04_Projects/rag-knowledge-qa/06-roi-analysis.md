@@ -1,3 +1,10 @@
+---
+title: "RAG知识问答 - ROI分析"
+date: 2026-06-04
+tags: [type/笔记, status/已完成, 项目/RAG知识问答]
+project: rag-knowledge-qa
+---
+
 # 06 - ROI 测算
 
 ## 1. 测算范围

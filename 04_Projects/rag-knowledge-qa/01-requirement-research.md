@@ -1,3 +1,10 @@
+---
+title: "RAG知识问答 - 需求调研"
+date: 2026-06-04
+tags: [type/笔记, status/已完成, 项目/RAG知识问答]
+project: rag-knowledge-qa
+---
+
 # 01 - 需求调研报告
 
 ## 1. 调研方法

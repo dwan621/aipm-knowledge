@@ -1,3 +1,10 @@
+---
+title: "AI写作助手 - 容错策略"
+date: 2026-06-04
+tags: [type/笔记, status/已完成, 项目/AI写作助手]
+project: ai-writing-assistant
+---
+
 # 05 - AI 错误处理策略
 
 ## 设计目标

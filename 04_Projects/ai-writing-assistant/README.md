@@ -1,3 +1,10 @@
+---
+title: "AI写作助手 - 项目总览"
+date: 2026-06-04
+tags: [type/笔记, status/已完成, 项目/AI写作助手]
+project: ai-writing-assistant
+---
+
 # AI 写作助手 - 产品方案
 
 ## 产品定位

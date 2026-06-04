@@ -1,3 +1,10 @@
+---
+title: "RAG知识问答 - 项目总览"
+date: 2026-06-04
+tags: [type/笔记, status/已完成, 项目/RAG知识问答]
+project: rag-knowledge-qa
+---
+
 # 企业知识库智能问答系统 - 产品方案
 
 ## 产品定位

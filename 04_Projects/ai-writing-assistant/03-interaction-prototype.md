@@ -1,3 +1,10 @@
+---
+title: "AI写作助手 - 交互原型"
+date: 2026-06-04
+tags: [type/笔记, status/已完成, 项目/AI写作助手]
+project: ai-writing-assistant
+---
+
 # 03 - 交互原型文档
 
 ## 1. 核心流程一：新建文档 → 大纲 → 写作

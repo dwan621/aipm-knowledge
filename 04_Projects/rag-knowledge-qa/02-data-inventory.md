@@ -1,3 +1,10 @@
+---
+title: "RAG知识问答 - 数据盘点"
+date: 2026-06-04
+tags: [type/笔记, status/已完成, 项目/RAG知识问答]
+project: rag-knowledge-qa
+---
+
 # 02 - 数据盘点报告
 
 ## 1. 盘点目标

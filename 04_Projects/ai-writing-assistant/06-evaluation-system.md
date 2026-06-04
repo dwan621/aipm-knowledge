@@ -1,3 +1,10 @@
+---
+title: "AI写作助手 - 评价体系"
+date: 2026-06-04
+tags: [type/笔记, status/已完成, 项目/AI写作助手]
+project: ai-writing-assistant
+---
+
 # 06 - 内容质量评估体系
 
 ## 设计目标

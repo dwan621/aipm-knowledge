@@ -1,3 +1,10 @@
+---
+title: "RAG知识问答 - PRD"
+date: 2026-06-04
+tags: [type/笔记, status/已完成, 项目/RAG知识问答]
+project: rag-knowledge-qa
+---
+
 # 企业知识库智能问答系统 - 产品需求文档 (PRD)
 
 > **版本**: v1.0 | **作者**: PM Team | **日期**: 2026-06-02 | **状态**: 待评审

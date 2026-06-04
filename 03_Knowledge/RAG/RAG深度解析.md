@@ -1,3 +1,9 @@
+---
+title: "RAG深度解析"
+date: 2026-06-04
+tags: [type/教程, status/已完成, 大模型/RAG, AI产品经理/技术架构]
+---
+
 # 第八章：RAG深度拆解
 
 > RAG（Retrieval-Augmented Generation，检索增强生成）是当前AI PM最需要掌握的技术范式。它是企业级AI应用落地最主流的架构选择。本章从PM视角完整拆解RAG的每一个环节。

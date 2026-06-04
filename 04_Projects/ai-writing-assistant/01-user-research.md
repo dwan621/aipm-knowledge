@@ -1,3 +1,10 @@
+---
+title: "AI写作助手 - 用户研究"
+date: 2026-06-04
+tags: [type/笔记, status/已完成, 项目/AI写作助手]
+project: ai-writing-assistant
+---
+
 # 01 - 用户研究报告
 
 ## 1. 研究方法

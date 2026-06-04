@@ -1,3 +1,9 @@
+---
+title: "Agent核心概念"
+date: 2026-06-04
+tags: [type/教程, status/已完成, 大模型/Agent, AI产品经理/Agent设计]
+---
+
 # 第十一章：AI Agent 核心概念与架构模式
 
 > Agent 是 2024-2026 年 AI 产品最重要的产品形态。它让 LLM 从"对话玩具"进化为"能动手的助手"。作为 AI PM，你必须理解 Agent 的底层运作机制，才能设计出靠谱的 Agent 产品——而不是把 Prompt 套个壳就叫 Agent。

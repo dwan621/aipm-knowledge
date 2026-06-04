@@ -1,3 +1,10 @@
+---
+title: "AI写作助手 - PRD"
+date: 2026-06-04
+tags: [type/笔记, status/已完成, 项目/AI写作助手]
+project: ai-writing-assistant
+---
+
 # AI写作助手 - 产品需求文档 (PRD)
 
 > **版本**: v1.0 | **作者**: PM Team | **日期**: 2026-06-02 | **状态**: 待评审

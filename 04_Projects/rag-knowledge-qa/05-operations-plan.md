@@ -1,3 +1,10 @@
+---
+title: "RAG知识问答 - 运营方案"
+date: 2026-06-04
+tags: [type/笔记, status/已完成, 项目/RAG知识问答]
+project: rag-knowledge-qa
+---
+
 # 05 - 运营方案
 
 ## 1. 运营目标
