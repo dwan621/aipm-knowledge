@@ -107,6 +107,8 @@
 - Google PAIR《People + AI Guidebook》
 - Microsoft《Guidelines for Human-AI Interaction》
 - 《Designing Machine Learning Systems》(Chip Huyen)
+- 📖 **本仓库深度章节**：
+  - [第十五章：多模态 AI 产品设计](docs/learning/15-multimodal-product-design.md) — 图像/视频/音频/视觉理解的产品设计方法论
 
 ### 项目案例：设计一个 AI 写作助手产品方案
 
@@ -180,6 +182,8 @@
 - OpenAI Cookbook / Anthropic Cookbook
 - LangChain / LlamaIndex 官方文档
 - 《Prompt Engineering Guide》(DAIR.AI)
+- 📖 **本仓库深度章节**：
+  - [第十四章：Prompt Engineering 深度专题](docs/learning/14-prompt-engineering.md) — Prompt 设计方法论、版本管理、A/B 测试、安全防护、产品化
 
 ### 项目案例：基于 LLM 构建一个合同审查助手
 
@@ -258,6 +262,10 @@
 - Anthropic《Building effective agents》
 - LangGraph / CrewAI / AutoGen 官方文档
 - 《The Agentic AI Handbook》
+- 📖 **本仓库深度章节**：
+  - [第十一章：AI Agent 核心概念与架构模式](docs/learning/11-agent-core-concepts.md) — Agent 循环、四种架构模式、工具使用、MCP 协议
+  - [第十二章：Agent 记忆系统、多Agent协作与安全治理](docs/learning/12-agent-memory-security.md) — 记忆系统、Multi-Agent、安全治理、可观测性
+  - [第十三章：AI Agent 产品设计与商业实践](docs/learning/13-agent-product-practice.md) — 产品设计原则、UX 模式、评估体系、框架对比、案例分析与商业化
 
 ### 项目案例：设计一个 AI 数据分析 Agent
 
@@ -392,6 +400,9 @@
 - **输入**（40%）：阅读文档/课程/论文 + 体验竞品
 - **输出**（40%）：完成项目案例的任务 + 写文档
 - **交流**（20%）：参加行业活动 + 与技术/产品同行讨论
+
+### 📖 跨模块技能章节
+- [第十六章：AI 产品技术架构与工程协作](docs/learning/16-tech-architecture-collaboration.md) — 四层架构模型、LLM API 工程化、PM-工程师协作方法、技术选型指南
 
 ---
 
