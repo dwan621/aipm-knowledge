@@ -11,8 +11,16 @@ tags: [type/MOC, status/进行中, 大模型/Agent, AI产品经理/Agent设计]
 ## 核心理论
 
 - [[Agent核心概念]]：Agent 的定义、架构模式（ReAct/Plan-Execute/Multi-Agent）、工具调用机制
+- [[Agent三大核心模块：规划-执行-反馈]]：Agent 的三大必备能力——规划、执行、反馈循环
 - [[Agent记忆与安全]]：短期/长期记忆管理、上下文窗口策略、安全护栏与权限控制
 - [[Agent产品实践]]：Agent 产品设计模式、多 Agent 协作、人机协同工作流
+
+## 开发框架与生态
+
+- [[Agent开发生态全景图]]：七大生态系 + 独立自研 + 企业平台 + IDE 终端，全局视野
+- [[Agent开发框架选型指南]]：开源框架深度对比（LangChain/LangGraph、LlamaIndex、AutoGen、CrewAI、LazyLLM 等）
+- [[低代码Agent工作流平台对比]]：Dify vs Coze、n8n vs Make，低代码路线选型
+- [[LazyLLM实战：构建RAG与Text2SQL综合问答Agent]]：从零构建综合问答 Agent 的完整实战案例
 
 ## 应用场景
 
